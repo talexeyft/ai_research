@@ -1,0 +1,2 @@
+[console_scripts]
+hypo = hypo_engine.cli.app:main

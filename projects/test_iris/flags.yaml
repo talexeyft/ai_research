@@ -1,0 +1,4 @@
+flags:
+  model_rf: true
+  use_pca: false
+  use_standard_scaler: true
